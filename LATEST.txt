@@ -1,4 +1,4 @@
-Latest releases (2026-12-18)
-Modbus Manager Pro: 1.10.2 (tag pro-v1.10.2)
-Modbus Manager Standard: 1.4.20 (tag v1.4.20)
-BACManager: 1.4.16 (vend123/bacmanager, tag v1.4.16)
+Latest releases (2026-12-24)
+Modbus Manager Pro: 1.10.3 (tag pro-v1.10.3)
+Modbus Manager Standard: 1.4.21 (tag v1.4.21)
+BACManager: 1.4.17 (vend123/bacmanager, tag v1.4.17)
